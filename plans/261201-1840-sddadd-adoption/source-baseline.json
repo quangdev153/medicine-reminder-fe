@@ -1,0 +1,122 @@
+[
+  {
+    "path": "src/app/(tabs)/history.tsx",
+    "sha256": "714730fb1344f77dbfbe9f2b78706860acd715ed2991e7ebdfcd9874a7c62af3"
+  },
+  {
+    "path": "src/app/(tabs)/index.tsx",
+    "sha256": "98cb1e97c5daf02518b9ec21bbab46111808eeca984608a50b33772e6c920306"
+  },
+  {
+    "path": "src/app/(tabs)/medicines.tsx",
+    "sha256": "a9e865c3804aae3d1fa3d535e9e127bf0469fc32021f25f7b591a6b9f99b8185"
+  },
+  {
+    "path": "src/app/(tabs)/_layout.tsx",
+    "sha256": "47604722dac8e9aed21342774218bbc9e710e23bdc71c98db77e470b87816a24"
+  },
+  {
+    "path": "src/app/add-medicine.tsx",
+    "sha256": "995bb920f5605ee0b6785fc25b31079f5e566ecd24b15095b2c456bc351e17c7"
+  },
+  {
+    "path": "src/app/explore.tsx",
+    "sha256": "bbfe7acb768935d92060a7af5f0aab13fe9311a8267019cea2cac6d0448e94e9"
+  },
+  {
+    "path": "src/app/index.tsx",
+    "sha256": "9e7c94ae8c12e582284ff8eb14adec730e56c7b7700ecf2b3bef9a078379a849"
+  },
+  {
+    "path": "src/app/log-dose.tsx",
+    "sha256": "04aa9420c2fe4a830deb8507b2a769b88033beea4d8865c4a4c34cdca1155d3b"
+  },
+  {
+    "path": "src/app/_layout.tsx",
+    "sha256": "5619ffaf37092a5370b1f7d53d034ba9e2ca726f1531f5d4ce557084ed5e8446"
+  },
+  {
+    "path": "src/components/animated-icon.module.css",
+    "sha256": "a70d5b1b0561336e53541e4fcca0431fa9e3671fc29dd232a44d546ff488423c"
+  },
+  {
+    "path": "src/components/animated-icon.tsx",
+    "sha256": "53772b1cfee876e9e79be0456fc6a4500b76a88e12990c63b3cc96d9ba9842b5"
+  },
+  {
+    "path": "src/components/animated-icon.web.tsx",
+    "sha256": "68913a19d9b81e064d087a0ce3fd60825669b4aeafb1151a87844eb55ef6599a"
+  },
+  {
+    "path": "src/components/app-tabs.tsx",
+    "sha256": "69f9558ef4b19a57d6ab124e12a95d778e36d4691df3e2a135ddbc91c5f5ec92"
+  },
+  {
+    "path": "src/components/app-tabs.web.tsx",
+    "sha256": "84b3fad97d07d83f1acf5128077443d1a3b180669c8685cd5184dec16ef02986"
+  },
+  {
+    "path": "src/components/external-link.tsx",
+    "sha256": "2838582e2dc21877652b710d4aee5f4ba5a795b17fcf63bd7ac9c25a749c8c26"
+  },
+  {
+    "path": "src/components/hint-row.tsx",
+    "sha256": "2b5b1bbd4da6d9946e9a267587d7d6279059b0fab01dfeca144cd8cc3653a099"
+  },
+  {
+    "path": "src/components/medicine-ui.tsx",
+    "sha256": "6577f356225750d393544d6fedb97cf1965d7998771f55499e95b114e2e0baec"
+  },
+  {
+    "path": "src/components/photo-input.tsx",
+    "sha256": "85753cb6d98bf60d99d7d26b3372e71982d8143e53aa39a4c1b4e93ca4e41443"
+  },
+  {
+    "path": "src/components/themed-text.tsx",
+    "sha256": "ae907d2b52a6a231963db7882acb5f853e6a08b94c34efc88d89fb1cd5f83264"
+  },
+  {
+    "path": "src/components/themed-view.tsx",
+    "sha256": "e13930b2f4dfd4dab093d1a86c1586825a97d56e895ba8cb9c89233e654138c9"
+  },
+  {
+    "path": "src/components/ui/collapsible.tsx",
+    "sha256": "73613fbb9c2d64215f7c365683ec790dbf6f04160bea48bc7273cc0a36d4a95b"
+  },
+  {
+    "path": "src/components/web-badge.tsx",
+    "sha256": "0af7715337e070c7c476202c8dd77f2fd6a3514255ace1ead9f832ccc8351a7f"
+  },
+  {
+    "path": "src/constants/theme.ts",
+    "sha256": "5c524dc8b8c75b01e6f5d10ec0d2efa094f3e4591cb8b2866508573806311a69"
+  },
+  {
+    "path": "src/data/demo-data.ts",
+    "sha256": "4e00e691c70ba6f4005b05550f426180f661a6035d73c5c9060185591c37b42f"
+  },
+  {
+    "path": "src/global.css",
+    "sha256": "3d65b4b82fe8112cd874d5058bb78b94743d2679958a421191802f4239cedf56"
+  },
+  {
+    "path": "src/hooks/use-color-scheme.ts",
+    "sha256": "33beb965500ae5fdfe5c8699805a6be94c8c126a751fbe2ed7bcae87df394882"
+  },
+  {
+    "path": "src/hooks/use-color-scheme.web.ts",
+    "sha256": "2659e913ed63240e2b089217440883646d6b0a7f527a0c3e6e460973824cfc48"
+  },
+  {
+    "path": "src/hooks/use-theme.ts",
+    "sha256": "267508aef2ef836c3267d3ffb52bbd499282a4ea1dab2c36e061e008945d77b8"
+  },
+  {
+    "path": "src/theme/tokens.ts",
+    "sha256": "5231069d1fbfb16b2df22df009e29c0374d75a694d0a8b941c2a8f066116d27c"
+  },
+  {
+    "path": "src/types/styles.d.ts",
+    "sha256": "c618a8f8e3fef75df80c42a37451adcf2a5886148f11cabfa32a689a65226127"
+  }
+]
